@@ -1,0 +1,6 @@
+{
+  "name": "Essential Corner — Authentic Beauty, Skincare & Eyewear",
+  "description": "Authentic K-Beauty, clinical skincare, body care, makeup, and designer eyewear boutique in Northmead, Lusaka with same-day pickup and courier delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

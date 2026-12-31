@@ -1,0 +1,381 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Bag — Essential Corner</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="677d0a23db3f1190===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#785B36',
+        'success': '#2E6F40',
+        'warning': '#A16207',
+        'light-primary': '#140C07',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2B211C',
+        'light-on-primary-container': '#F1DFD7',
+        'light-secondary': '#645D5A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EBE0DC',
+        'light-on-secondary-container': '#352F2D',
+        'light-tertiary': '#080E10',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FEF8F6',
+        'light-on-background': '#1D1B1B',
+        'light-surface': '#FEF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F2F1',
+        'light-surface-container': '#F2EDEB',
+        'light-surface-container-high': '#ECE7E5',
+        'light-on-surface': '#1D1B1B',
+        'light-on-surface-variant': '#4E4541',
+        'light-outline': '#807570',
+        'light-outline-variant': '#D1C4BE',
+        'light-inverse-surface': '#32302F',
+        'light-inverse-on-surface': '#F5EFEE',
+        'dark-primary': '#D5C3BB',
+        'dark-on-primary': '#392E29',
+        'dark-primary-container': '#2B211C',
+        'dark-on-primary-container': '#F1DFD7',
+        'dark-secondary': '#CFC4C0',
+        'dark-on-secondary': '#352F2D',
+        'dark-secondary-container': '#4C4543',
+        'dark-on-secondary-container': '#EBE0DC',
+        'dark-tertiary': '#C2C7CA',
+        'dark-on-tertiary': '#2B3133',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141312',
+        'dark-on-background': '#E7E1E0',
+        'dark-surface': '#141312',
+        'dark-surface-container-lowest': '#0F0E0D',
+        'dark-surface-container-low': '#1D1B1B',
+        'dark-surface-container': '#211F1F',
+        'dark-surface-container-high': '#2B2929',
+        'dark-on-surface': '#E7E1E0',
+        'dark-on-surface-variant': '#D1C4BE',
+        'dark-outline': '#9A8E89',
+        'dark-outline-variant': '#4E4541',
+        'dark-inverse-surface': '#E7E1E0',
+        'dark-inverse-on-surface': '#32302F',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body flex flex-col">
+
+  <!-- Announcement Bar -->
+  <div class="w-full bg-light-primary text-light-on-primary py-gutter-sm px-page-margin text-center">
+    <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest">
+      100% Authentic Beauty &amp; Eyewear · Free Lusaka Delivery Over K1,500 · Northmead Shop No. 15
+    </p>
+  </div>
+
+  <!-- Shared Header -->
+  <header class="sticky top-0 z-30 w-full bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../home/Home.html" class="flex flex-col items-start">
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg tracking-widest uppercase text-light-on-surface">ESSENTIAL CORNER</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">COSMETICS</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="../shop/ShopCatalog.html" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Shop All</a>
+        <a href="../shop/ShopCatalog.html" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Skincare</a>
+        <a href="../shop/ShopCatalog.html" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Makeup</a>
+        <a href="../shop/ShopCatalog.html" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Eyewear</a>
+        <a href="../about/OurStory.html" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Our Story</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search products" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">search</span>
+        </button>
+        <a href="../about/OurStory.html" aria-label="Store location" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">person</span>
+        </a>
+        <a href="../shopping-bag/ShoppingBag.html" aria-label="Shopping bag with 3 items" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm absolute -top-0.5 -right-0.5 w-5 h-5 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center tabular-nums">3</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-section">
+    <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface mb-gutter-xl">Shopping Bag</h1>
+
+    <!-- 2-Column Glownest-inspired Bag & Summary -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Left: Bag Items -->
+      <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+        <!-- Item 1 -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-lg">
+          <div class="flex items-center gap-gutter-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbb71SKm8R_fyV0DjtVQJAMRmwldgssnVywjUUNMJimsuClttG5piaZ8BmaqKWaoCyKJx8aqEbrpHOlnE1dmWVkFWa03jjr1855iEWO8xNtD62zBSxvUMNYMRjSxjWbLlD29C4giRHrbuPs2OaeEqh9hYvLy2g-GWUcpOC29iA_00duFDvOA5kN_iQXGUDmUFmHBvsBMypRSpshyozFOXylWQQigHG9M9HebV6wlK8dhjWf9uFLmHso8g" alt="COSRX Advanced Snail 92 Cream" class="w-20 h-20 object-cover border border-light-outline-variant rounded-sm" data-stitch-original-src="75c89ac4e15b9ea7===../../images/prod_snail_cream.jpg">
+            <div class="flex flex-col gap-gutter-xs">
+              <a href="../product-detail/ProductDetail.html" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface hover:text-accent">COSRX Advanced Snail 92 Cream</a>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-success">In Stock · 100 g Jar</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Same-day Northmead pickup eligible</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xl self-end sm:self-center">
+            <div class="inline-flex items-center border border-light-outline-variant rounded-sm">
+              <button type="button" class="qty-dec w-8 h-8 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container" aria-label="Decrease quantity">−</button>
+              <span data-design-text-token="mono-md" class="qty-val font-mono text-mono-md px-gutter-md tabular-nums">1</span>
+              <button type="button" class="qty-inc w-8 h-8 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container" aria-label="Increase quantity">+</button>
+            </div>
+            <div class="flex flex-col items-end gap-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">K420</span>
+              <button type="button" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-error">Remove</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 2 -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-lg">
+          <div class="flex items-center gap-gutter-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7Xyb0NBpq_ddAI6cd4OJpZi6jmuT3SC29ckxPY1bri5HgD56ZygSxwe9T6wwFLZVce-N5amMz9SErsyFKrU5wLhg14dze1NBv4i5TpzX7gmNmTGwfakDZHiBBu49z0I8GG4Fca6ZR4JuA1ZV9REKaUaJMCWSoXjL0Fx05SiGqbhiDLhxMm6jWEyTViaAJpH_x1Fr8hSlHLpt6U__X6978uTQrcsscU1oR1oFj4Q4d3jArJiJLgmsn5g" alt="Anua 10+ Azelaic Acid Serum" class="w-20 h-20 object-cover border border-light-outline-variant rounded-sm" data-stitch-original-src="6fced4b783aba5d9===../../images/prod_anua_serum.jpg">
+            <div class="flex flex-col gap-gutter-xs">
+              <a href="../product-detail/ProductDetail.html" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface hover:text-accent">Anua 10+ Azelaic Acid Serum</a>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-success">In Stock · 30 ml</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Same-day Northmead pickup eligible</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xl self-end sm:self-center">
+            <div class="inline-flex items-center border border-light-outline-variant rounded-sm">
+              <button type="button" class="qty-dec w-8 h-8 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container" aria-label="Decrease quantity">−</button>
+              <span data-design-text-token="mono-md" class="qty-val font-mono text-mono-md px-gutter-md tabular-nums">1</span>
+              <button type="button" class="qty-inc w-8 h-8 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container" aria-label="Increase quantity">+</button>
+            </div>
+            <div class="flex flex-col items-end gap-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">K480</span>
+              <button type="button" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-error">Remove</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 3 -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-lg">
+          <div class="flex items-center gap-gutter-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCiPWwiJTqYhtCAeuXwvplskLOFZZPcHRilYqLcxS5nCgcCKXpOoQhQBikQeyiz4Il0jiYEGF6wo2r9wGaAGuIl_Y29Cvd-DirFpflx_Shn8zksUIWtKWcBwX827JLJJytVjLGUx9dA2K_rt4HR0txO6uipXnkFzvUEXUtrHBXS-76AMil-BrS-QWbXMtYclZQlc-7VDdhiHpy-KsR5FfRRZt6dV8vPGv1rFZCWFC2ZsHsPCmGoUg" alt="Laneige Lip Sleeping Mask Berry" class="w-20 h-20 object-cover border border-light-outline-variant rounded-sm" data-stitch-original-src="c91ea5061b060a55===../../images/prod_lip_mask.jpg">
+            <div class="flex flex-col gap-gutter-xs">
+              <a href="../product-detail/ProductDetail.html" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface hover:text-accent">Laneige Lip Sleeping Mask (Berry)</a>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-success">In Stock · 20 g</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Same-day Northmead pickup eligible</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xl self-end sm:self-center">
+            <div class="inline-flex items-center border border-light-outline-variant rounded-sm">
+              <button type="button" class="qty-dec w-8 h-8 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container" aria-label="Decrease quantity">−</button>
+              <span data-design-text-token="mono-md" class="qty-val font-mono text-mono-md px-gutter-md tabular-nums">1</span>
+              <button type="button" class="qty-inc w-8 h-8 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container" aria-label="Increase quantity">+</button>
+            </div>
+            <div class="flex flex-col items-end gap-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">K380</span>
+              <button type="button" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-error">Remove</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Right: Order Summary Card -->
+      <aside data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-4 bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-xl flex flex-col gap-gutter-lg">
+        <header class="pb-gutter-sm border-b border-light-outline-variant">
+          <h2 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface">Order Summary</h2>
+        </header>
+
+        <div class="flex items-center gap-gutter-sm">
+          <input type="text" placeholder="Promo code" aria-label="Promo code" class="flex-1 px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+          <button type="button" class="px-gutter-lg py-gutter-sm bg-light-surface-container-high border border-light-outline-variant rounded-sm text-light-on-surface hover:border-light-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Apply</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+          <div class="flex justify-between">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Items (3)</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">K1,280</span>
+          </div>
+          <div class="flex justify-between">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Lusaka Courier</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">K60</span>
+          </div>
+          <div class="flex justify-between pt-gutter-sm border-t border-light-outline-variant">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Estimated Total</span>
+            <span data-design-text-token="title-lg" class="font-mono text-title-lg text-light-on-surface tabular-nums">K1,340</span>
+          </div>
+        </div>
+
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Add K220 more for free Lusaka delivery, or choose free Northmead Shop No. 15 pickup at checkout.
+        </p>
+
+        <footer>
+          <a href="../checkout/Checkout.html" class="w-full inline-flex items-center justify-center py-gutter-md px-gutter-lg bg-light-primary text-light-on-primary rounded-sm hover:bg-light-primary-container transition-colors duration-state-change uppercase">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Proceed to Checkout</span>
+          </a>
+        </footer>
+      </aside>
+    </div>
+
+    <!-- Upsell Row -->
+    <section class="mt-section pt-section border-t border-light-outline-variant">
+      <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface mb-gutter-lg">Pairs Well With Your Bag</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrALeXDcGWzSH2biLIsGJjCDZgP2GS75lGug7cAINyjf-CX7pk3BpbGUMn0JCPPbChHLULJW_0pbDaKTiSYxUTe569BTuwiaP2aTmklW3PNpqqKl3qZK5BmYFeZsDmyBBDW8LGxUX8HzZm3bfh2S0pzLpmVQ1sug0mcJw-jchdqV-3NqdM4_X5SJGY2tdWP7Z6V1YoflilVg9fzM_vnllSWL5YgNdDCEZpVFZAWFAQpEr5o9fE6K8ki6kliLutY" alt="The Ordinary Glycolic Acid 7%" class="w-20 h-20 object-cover bg-light-surface-container-low" data-stitch-original-src="7723d3ecd2f39f31===../../images/prod_glycolic_toner.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">The Ordinary Glycolic 7%</h3>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">K360</span>
+          </div>
+          <button type="button" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant hover:border-light-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Add</span>
+          </button>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFFXtjKIE5UTBEGRV_9cQoy_bwvKgns4UHO03N-osS2hQsEAbNTIdw_KMrJjzIXZ1Pn2-eccD8oHxHteZSuDtecjh48cBqYGp5Lkip4ijrUrBKIWDAwyXYKxObyKzNaY66j8q9i8jgmqCk3Q8PCl-poTmnGjmz8ZdBbjLw42CoAtW5a3DUVj-GCGXzWfA13Eq_nO6sdLsel24iZXpwrOURExNgDIDIzN8wMCHGaoiPtNQ_Ll5tVajA" alt="Anthelios UVmune SPF 50+" class="w-20 h-20 object-cover bg-light-surface-container-low" data-stitch-original-src="a6e5735ac55f2649===../../images/prod_sunscreen.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Anthelios UVmune SPF 50+</h3>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">K540</span>
+          </div>
+          <button type="button" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant hover:border-light-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Add</span>
+          </button>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFsK_z92-P5Wq8G7ZeSk2_2pfK2OICGuUVTJAalfKmyE92PC9MHtrR-p8HhTLv_cMP4_gzUSaj2g7niK71lHUMWs6OrRpKjx2CFdpT_Rrmk6MpdcnMcy-b-k-h1UXhbMW8_wfF-SPZjabehxYKjeq7tIoHexbC_q4a6XzG2KLcD22116UBhEjC0vGX-ivKrgR-SC3nKEojz96aXdEbu9XnkQGiBOY1h8eXECE-Dz9R0UUJUcUKvDXS0Q" alt="Skin Brightening Black Soap" class="w-20 h-20 object-cover bg-light-surface-container-low" data-stitch-original-src="2359dc5a095d370d===../../images/prod_black_soap.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Skin Black Soap (Midi)</h3>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">K190</span>
+          </div>
+          <button type="button" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant hover:border-light-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Add</span>
+          </button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest">
+    <div class="max-w-7xl mx-auto px-page-margin py-section grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+      <div class="md:col-span-5 flex flex-col gap-gutter-md">
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase tracking-widest text-light-on-surface">ESSENTIAL CORNER</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-sm text-pretty">
+          100% authentic K-Beauty, clinical skincare, body care, cosmetics, and eyewear in the heart of Lusaka.
+        </p>
+      </div>
+      <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface">Shop</h3>
+        <a href="../shop/ShopCatalog.html" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">K-Beauty &amp; Serums</a>
+        <a href="../shop/ShopCatalog.html" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Body &amp; Oils</a>
+        <a href="../shop/ShopCatalog.html" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Makeup</a>
+        <a href="../shop/ShopCatalog.html" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Eyewear</a>
+      </div>
+      <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface">Client Care</h3>
+        <a href="../about/OurStory.html" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">72-Hour Pickup Policy</a>
+        <a href="../about/OurStory.html" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Eyewear Final Sale</a>
+        <a href="../about/OurStory.html" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Authenticity Guarantee</a>
+      </div>
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface">Visit Us</h3>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">271 Northmead Shopping Center, Shop No. 15, Lusaka</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Mon–Sat: 08:00 – 18:00 · Sun: 08:00 – 15:00</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.qty-inc').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var val = btn.parentElement.querySelector('.qty-val');
+        val.textContent = String(Number(val.textContent) + 1);
+      });
+    });
+    document.querySelectorAll('.qty-dec').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var val = btn.parentElement.querySelector('.qty-val');
+        var n = Number(val.textContent);
+        if (n > 1) val.textContent = String(n - 1);
+      });
+    });
+  </script>
+
+
+</body></html>
